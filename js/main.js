@@ -7,9 +7,11 @@
 (function () {
   "use strict";
 
-  /* ---- Webinar slot + countdown (single Saturday session) ---- */
+  /* ---- Webinar slots + countdown (3 Saturdays; earliest is default) ---- */
   const SLOTS = [
-    { label: "Sat, 26 Dec", iso: "2026-12-26T18:00:00+05:30" }
+    { label: "Sat, 26 Dec", iso: "2026-12-26T18:00:00+05:30" },
+    { label: "Sat, 2 Jan",  iso: "2027-01-02T18:00:00+05:30" },
+    { label: "Sat, 9 Jan",  iso: "2027-01-09T18:00:00+05:30" }
   ];
   let WEBINAR_TS = new Date(SLOTS[0].iso).getTime();
   const WEBINAR_LEN_MS = 90 * 60 * 1000; // 90 min live window
