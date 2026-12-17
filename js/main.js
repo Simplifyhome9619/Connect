@@ -7,14 +7,9 @@
 (function () {
   "use strict";
 
-  /* ---- Webinar slots + countdown (3 Saturdays; earliest is default) ---- */
-  // Each slot is a separate Zoom session; all at 6:00 PM IST. Countdown
-  // ticks to whichever slot is currently selected on the page (slot pills
-  // in the hero drive this).
+  /* ---- Webinar slot + countdown (single Saturday session) ---- */
   const SLOTS = [
-    { label: "Sat, 19 Dec", iso: "2026-12-19T18:00:00+05:30" },
-    { label: "Sat, 26 Dec", iso: "2026-12-26T18:00:00+05:30" },
-    { label: "Sat, 2 Jan",  iso: "2027-01-02T18:00:00+05:30" }
+    { label: "Sat, 26 Dec", iso: "2026-12-26T18:00:00+05:30" }
   ];
   let WEBINAR_TS = new Date(SLOTS[0].iso).getTime();
   const WEBINAR_LEN_MS = 90 * 60 * 1000; // 90 min live window

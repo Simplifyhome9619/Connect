@@ -117,8 +117,8 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
               </div>
               <div class="webinar-card__meta">
-                <span class="webinar-card__lbl">Day</span>
-                <span class="webinar-card__val">Saturday</span>
+                <span class="webinar-card__lbl">Date</span>
+                <span class="webinar-card__val">Sat, 26 Dec</span>
               </div>
             </div>
 
@@ -204,29 +204,7 @@
               <input type="email" name="email" required autocomplete="email" placeholder="you@example.com" />
             </label>
 
-            <div class="field" role="radiogroup" aria-label="Pick a webinar date">
-              <span class="field__lbl">Pick your slot<span class="req">*</span></span>
-              <div class="slot-picker slot-picker--form">
-                <div class="slot-picker__options">
-                  <button type="button" class="slot-pill is-selected" role="radio" aria-checked="true"
-                          data-slot="2026-12-19T18:00:00+05:30" data-label="Sat, 19 Dec">
-                    <span class="slot-pill__day">Sat</span>
-                    <span class="slot-pill__date serif">19 Dec</span>
-                  </button>
-                  <button type="button" class="slot-pill" role="radio" aria-checked="false"
-                          data-slot="2026-12-26T18:00:00+05:30" data-label="Sat, 26 Dec">
-                    <span class="slot-pill__day">Sat</span>
-                    <span class="slot-pill__date serif">26 Dec</span>
-                  </button>
-                  <button type="button" class="slot-pill" role="radio" aria-checked="false"
-                          data-slot="2027-01-02T18:00:00+05:30" data-label="Sat, 2 Jan">
-                    <span class="slot-pill__day">Sat</span>
-                    <span class="slot-pill__date serif">2 Jan</span>
-                  </button>
-                </div>
-              </div>
-              <input type="hidden" name="slot" id="slotInput" value="Sat, 19 Dec" />
-            </div>
+            <input type="hidden" name="slot" id="slotInput" value="Sat, 26 Dec" />
 
             <button type="submit" class="btn btn--primary btn--wide">
               Reserve My Seat &mdash; &#8377;99
@@ -734,6 +712,6 @@
     </nav>
   </div>
 
-  <script src="js/main.js?v=20261208slot" defer></script>
+  <script src="js/main.js?v=20261217single" defer></script>
 </body>
 </html>
