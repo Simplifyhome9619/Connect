@@ -1,0 +1,231 @@
+/* =========================================================
+   value-fit.css
+   "What's included in ₹99" (value stack)
+   "Is this for you?" (self-qualifier)
+   ========================================================= */
+
+/* ---------- Value stack ---------- */
+
+.value {
+  background: var(--bg);
+  padding: 4rem 0 3.5rem;
+  border-top: 1px solid var(--cream-line);
+}
+
+.value__inner {
+  text-align: center;
+}
+
+.value__head {
+  margin: 0 0 2.25rem;
+}
+
+.value__kicker {
+  color: var(--think);
+  margin: 0 0 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.value__title {
+  margin: 0;
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
+  line-height: 1.25;
+  color: var(--cream);
+}
+
+.value__title .amt {
+  color: var(--think);
+  font-style: italic;
+}
+
+.value__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.value__cell {
+  position: relative;
+  padding: 1.6rem 1.25rem;
+  background: var(--panel);
+  border: 1px solid var(--cream-line);
+  border-radius: var(--radius-lg);
+  text-align: left;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.value__cell:hover {
+  border-color: rgba(214, 154, 62, 0.4);
+  transform: translateY(-2px);
+}
+
+.value__icon {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--think);
+  background: var(--think-bg);
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.value__cell h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--cream);
+  font-family: var(--font-serif);
+}
+
+.value__cell p {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--cream-dim);
+}
+
+/* ---------- Fit (Is this for you?) ---------- */
+
+.fit {
+  background: var(--panel);
+  padding: 4.5rem 0;
+  border-top: 1px solid var(--cream-line);
+  border-bottom: 1px solid var(--cream-line);
+}
+
+.fit__inner {
+  text-align: center;
+}
+
+.fit__head {
+  margin: 0 0 2.5rem;
+}
+
+.fit__kicker {
+  color: var(--think);
+  margin: 0 0 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.fit__title {
+  margin: 0;
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
+  line-height: 1.25;
+  color: var(--cream);
+}
+
+.fit__cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  max-width: 920px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.fit-col {
+  padding: 1.75rem 1.5rem;
+  background: var(--bg);
+  border: 1px solid var(--cream-line);
+  border-radius: var(--radius-lg);
+}
+
+.fit-col--yes {
+  border-color: rgba(91, 148, 100, 0.3);
+}
+
+.fit-col--no {
+  border-color: rgba(194, 90, 60, 0.3);
+}
+
+.fit-col__title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: var(--font-serif);
+  color: var(--cream);
+}
+
+.fit-col__mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.fit-col--yes .fit-col__mark {
+  background: var(--go-bg);
+  color: var(--go);
+}
+
+.fit-col--no .fit-col__mark {
+  background: var(--stop-bg);
+  color: var(--stop);
+}
+
+.fit-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.fit-col li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--cream-dim);
+}
+
+.fit-col li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.fit-col--yes li::before {
+  background: var(--go);
+}
+
+.fit-col--no li::before {
+  background: var(--stop);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 760px) {
+  .value { padding: 3rem 0 2.5rem; }
+  .value__grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  .value__cell { padding: 1.25rem 1.1rem; }
+
+  .fit { padding: 3rem 0; }
+  .fit__cols {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  .fit-col { padding: 1.4rem 1.2rem; }
+}
